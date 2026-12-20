@@ -1,0 +1,117 @@
+{
+  "name": "Kalshi BTC bot",
+  "mode": "paper",
+  "note": "Simulated (fake) money. No real trades are placed.",
+  "markets": "Hourly BTC markets (15-minute markets watched, not bet on)",
+  "updated": "2026-12-20T18:45:49Z",
+  "test_started": "2026-12-20T13:27:28Z",
+  "starting_balance": 100.0,
+  "balance": 96.52,
+  "net_after_fees": -3.48,
+  "wins": 9,
+  "finished": 17,
+  "open_bets": 0,
+  "open_cost": 0,
+  "recent_bets": [
+    {
+      "placed": "2026-12-20T17:27:38Z",
+      "market": "15-min: BTC up?",
+      "side": "NO",
+      "contracts": 7,
+      "price": 0.58,
+      "cost": 4.18,
+      "result": "lost",
+      "pnl": -4.18
+    },
+    {
+      "placed": "2026-12-20T17:02:25Z",
+      "market": "15-min: BTC up?",
+      "side": "NO",
+      "contracts": 2,
+      "price": 0.2,
+      "cost": 0.43,
+      "result": "lost",
+      "pnl": -0.43
+    },
+    {
+      "placed": "2026-12-20T16:36:09Z",
+      "market": "15-min: BTC up?",
+      "side": "NO",
+      "contracts": 3,
+      "price": 0.46,
+      "cost": 1.44,
+      "result": "lost",
+      "pnl": -1.44
+    },
+    {
+      "placed": "2026-12-20T16:28:04Z",
+      "market": "15-min: BTC up?",
+      "side": "NO",
+      "contracts": 6,
+      "price": 0.33,
+      "cost": 2.08,
+      "result": "won",
+      "pnl": 3.92
+    },
+    {
+      "placed": "2026-12-20T16:08:58Z",
+      "market": "15-min: BTC up?",
+      "side": "NO",
+      "contracts": 5,
+      "price": 0.16,
+      "cost": 0.85,
+      "result": "lost",
+      "pnl": -0.85
+    },
+    {
+      "placed": "2026-12-20T15:54:27Z",
+      "market": "15-min: BTC up?",
+      "side": "YES",
+      "contracts": 4,
+      "price": 0.72,
+      "cost": 2.94,
+      "result": "won",
+      "pnl": 1.06
+    },
+    {
+      "placed": "2026-12-20T15:42:19Z",
+      "market": "15-min: BTC up?",
+      "side": "YES",
+      "contracts": 4,
+      "price": 0.72,
+      "cost": 2.94,
+      "result": "lost",
+      "pnl": -2.94
+    },
+    {
+      "placed": "2026-12-20T15:02:09Z",
+      "market": "15-min: BTC up?",
+      "side": "NO",
+      "contracts": 3,
+      "price": 0.27,
+      "cost": 0.86,
+      "result": "lost",
+      "pnl": -0.86
+    },
+    {
+      "placed": "2026-12-20T14:50:20Z",
+      "market": "Hourly: BTC above $46,000",
+      "side": "YES",
+      "contracts": 1,
+      "price": 0.77,
+      "cost": 0.79,
+      "result": "won",
+      "pnl": 0.21
+    },
+    {
+      "placed": "2026-12-20T14:34:35Z",
+      "market": "Hourly: BTC $46,400-46,500",
+      "side": "NO",
+      "contracts": 3,
+      "price": 0.84,
+      "cost": 2.55,
+      "result": "won",
+      "pnl": 0.45
+    }
+  ]
+}

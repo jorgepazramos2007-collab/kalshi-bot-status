@@ -3,16 +3,46 @@
   "mode": "paper",
   "note": "Simulated (fake) money. No real trades are placed.",
   "markets": "Hourly BTC markets (15-minute markets watched, not bet on)",
-  "updated": "2026-12-22T01:46:04Z",
+  "updated": "2026-12-22T02:01:06Z",
   "test_started": "2026-12-20T13:27:28Z",
   "starting_balance": 100.0,
   "balance": 121.85,
   "net_after_fees": 21.85,
   "wins": 37,
   "finished": 50,
-  "open_bets": 0,
-  "open_cost": 0,
+  "open_bets": 3,
+  "open_cost": 11.73,
   "recent_bets": [
+    {
+      "placed": "2026-12-22T01:46:29Z",
+      "market": "Hourly: BTC $44,900-45,000",
+      "side": "NO",
+      "contracts": 7,
+      "price": 0.77,
+      "cost": 5.48,
+      "result": "open",
+      "pnl": null
+    },
+    {
+      "placed": "2026-12-22T01:46:29Z",
+      "market": "Hourly: BTC above $44,700",
+      "side": "NO",
+      "contracts": 7,
+      "price": 0.07,
+      "cost": 0.53,
+      "result": "open",
+      "pnl": null
+    },
+    {
+      "placed": "2026-12-22T01:46:29Z",
+      "market": "Hourly: BTC above $44,900",
+      "side": "NO",
+      "contracts": 8,
+      "price": 0.7,
+      "cost": 5.72,
+      "result": "open",
+      "pnl": null
+    },
     {
       "placed": "2026-12-22T00:43:54Z",
       "market": "Hourly: BTC $45,000-45,100",
@@ -82,36 +112,6 @@
       "cost": 6.96,
       "result": "won",
       "pnl": 2.04
-    },
-    {
-      "placed": "2026-12-21T20:28:01Z",
-      "market": "Hourly: BTC above $44,500",
-      "side": "YES",
-      "contracts": 4,
-      "price": 0.63,
-      "cost": 2.59,
-      "result": "won",
-      "pnl": 1.41
-    },
-    {
-      "placed": "2026-12-21T16:45:35Z",
-      "market": "Hourly: BTC $45,100-45,200",
-      "side": "YES",
-      "contracts": 4,
-      "price": 0.14,
-      "cost": 0.6,
-      "result": "won",
-      "pnl": 3.4
-    },
-    {
-      "placed": "2026-12-21T16:45:35Z",
-      "market": "Hourly: BTC $45,400-45,500",
-      "side": "NO",
-      "contracts": 2,
-      "price": 0.84,
-      "cost": 1.7,
-      "result": "won",
-      "pnl": 0.3
     }
   ]
 }

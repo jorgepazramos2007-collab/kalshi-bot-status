@@ -3,16 +3,26 @@
   "mode": "paper",
   "note": "Simulated (fake) money. No real trades are placed.",
   "markets": "Hourly BTC markets (15-minute markets watched, not bet on)",
-  "updated": "2026-12-22T12:53:53Z",
+  "updated": "2026-12-22T13:08:59Z",
   "test_started": "2026-12-20T13:27:28Z",
   "starting_balance": 100.0,
-  "balance": 114.71,
-  "net_after_fees": 14.71,
-  "wins": 46,
-  "finished": 63,
-  "open_bets": 3,
-  "open_cost": 10.09,
+  "balance": 115.78,
+  "net_after_fees": 15.78,
+  "wins": 49,
+  "finished": 67,
+  "open_bets": 0,
+  "open_cost": 0,
   "recent_bets": [
+    {
+      "placed": "2026-12-22T12:55:21Z",
+      "market": "Hourly: BTC $45,000-45,100",
+      "side": "NO",
+      "contracts": 2,
+      "price": 0.91,
+      "cost": 1.84,
+      "result": "won",
+      "pnl": 0.16
+    },
     {
       "placed": "2026-12-22T12:46:06Z",
       "market": "Hourly: BTC $45,200-45,300",
@@ -20,8 +30,8 @@
       "contracts": 2,
       "price": 0.29,
       "cost": 0.61,
-      "result": "open",
-      "pnl": null
+      "result": "lost",
+      "pnl": -0.61
     },
     {
       "placed": "2026-12-22T12:46:06Z",
@@ -30,8 +40,8 @@
       "contracts": 7,
       "price": 0.9,
       "cost": 6.35,
-      "result": "open",
-      "pnl": null
+      "result": "won",
+      "pnl": 0.65
     },
     {
       "placed": "2026-12-22T12:46:06Z",
@@ -40,8 +50,8 @@
       "contracts": 4,
       "price": 0.77,
       "cost": 3.13,
-      "result": "open",
-      "pnl": null
+      "result": "won",
+      "pnl": 0.87
     },
     {
       "placed": "2026-12-22T10:48:53Z",
@@ -102,16 +112,6 @@
       "cost": 2.41,
       "result": "won",
       "pnl": 0.59
-    },
-    {
-      "placed": "2026-12-22T03:11:16Z",
-      "market": "Hourly: BTC above $45,900",
-      "side": "NO",
-      "contracts": 4,
-      "price": 0.88,
-      "cost": 3.55,
-      "result": "won",
-      "pnl": 0.45
     }
   ]
 }

@@ -18,3 +18,5 @@ https://raw.githubusercontent.com/jorgepazramos2007-collab/kalshi-bot-status/mai
 | `open_bets`, `open_cost` | Bets still waiting to settle, and what they cost |
 | `updated` | When this file was last written (UTC) |
 | `recent_bets` | The last 10 bets, newest first |
+
+[`trades.csv`](trades.csv) lists every paper bet (one row each, times in Unix seconds).

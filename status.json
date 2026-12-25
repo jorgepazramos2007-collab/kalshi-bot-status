@@ -3,16 +3,56 @@
   "mode": "paper",
   "note": "Simulated (fake) money. No real trades are placed.",
   "markets": "Hourly BTC markets (15-minute markets watched, not bet on)",
-  "updated": "2026-12-25T14:12:52Z",
+  "updated": "2026-12-25T14:27:58Z",
   "test_started": "2026-12-20T13:27:28Z",
   "starting_balance": 100.0,
   "balance": 102.08,
   "net_after_fees": 2.08,
   "wins": 88,
   "finished": 129,
-  "open_bets": 0,
-  "open_cost": 0,
+  "open_bets": 4,
+  "open_cost": 12.13,
   "recent_bets": [
+    {
+      "placed": "2026-12-25T14:22:15Z",
+      "market": "Hourly: BTC above $49,200",
+      "side": "YES",
+      "contracts": 5,
+      "price": 0.86,
+      "cost": 4.35,
+      "result": "open",
+      "pnl": null
+    },
+    {
+      "placed": "2026-12-25T14:22:15Z",
+      "market": "Hourly: BTC above $49,300",
+      "side": "YES",
+      "contracts": 5,
+      "price": 0.81,
+      "cost": 4.11,
+      "result": "open",
+      "pnl": null
+    },
+    {
+      "placed": "2026-12-25T14:22:15Z",
+      "market": "Hourly: BTC above $49,400",
+      "side": "YES",
+      "contracts": 3,
+      "price": 0.75,
+      "cost": 2.29,
+      "result": "open",
+      "pnl": null
+    },
+    {
+      "placed": "2026-12-25T14:22:15Z",
+      "market": "Hourly: BTC above $49,500",
+      "side": "YES",
+      "contracts": 2,
+      "price": 0.67,
+      "cost": 1.38,
+      "result": "open",
+      "pnl": null
+    },
     {
       "placed": "2026-12-25T10:30:12Z",
       "market": "Hourly: BTC above $50,700",
@@ -72,46 +112,6 @@
       "cost": 2.47,
       "result": "won",
       "pnl": 0.53
-    },
-    {
-      "placed": "2026-12-25T09:41:30Z",
-      "market": "Hourly: BTC above $50,500",
-      "side": "NO",
-      "contracts": 9,
-      "price": 0.81,
-      "cost": 7.39,
-      "result": "won",
-      "pnl": 1.61
-    },
-    {
-      "placed": "2026-12-25T05:58:19Z",
-      "market": "Hourly: BTC $49,500-49,600",
-      "side": "NO",
-      "contracts": 5,
-      "price": 0.9,
-      "cost": 4.54,
-      "result": "won",
-      "pnl": 0.46
-    },
-    {
-      "placed": "2026-12-25T05:46:06Z",
-      "market": "Hourly: BTC above $49,800",
-      "side": "NO",
-      "contracts": 3,
-      "price": 0.68,
-      "cost": 2.09,
-      "result": "won",
-      "pnl": 0.91
-    },
-    {
-      "placed": "2026-12-25T05:35:17Z",
-      "market": "Hourly: BTC above $50,000",
-      "side": "NO",
-      "contracts": 5,
-      "price": 0.86,
-      "cost": 4.35,
-      "result": "won",
-      "pnl": 0.65
     }
   ]
 }

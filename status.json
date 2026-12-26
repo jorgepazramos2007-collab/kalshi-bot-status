@@ -3,16 +3,46 @@
   "mode": "paper",
   "note": "Simulated (fake) money. No real trades are placed.",
   "markets": "Hourly BTC markets (15-minute markets watched, not bet on)",
-  "updated": "2026-12-26T02:41:15Z",
+  "updated": "2026-12-26T02:56:17Z",
   "test_started": "2026-12-20T13:27:28Z",
   "starting_balance": 100.0,
   "balance": 99.87,
   "net_after_fees": -0.13,
   "wins": 96,
   "finished": 144,
-  "open_bets": 0,
-  "open_cost": 0,
+  "open_bets": 3,
+  "open_cost": 11.88,
   "recent_bets": [
+    {
+      "placed": "2026-12-26T02:51:40Z",
+      "market": "Hourly: BTC above $49,400",
+      "side": "YES",
+      "contracts": 5,
+      "price": 0.89,
+      "cost": 4.49,
+      "result": "open",
+      "pnl": null
+    },
+    {
+      "placed": "2026-12-26T02:51:40Z",
+      "market": "Hourly: BTC above $49,500",
+      "side": "YES",
+      "contracts": 7,
+      "price": 0.74,
+      "cost": 5.28,
+      "result": "open",
+      "pnl": null
+    },
+    {
+      "placed": "2026-12-26T02:51:40Z",
+      "market": "Hourly: BTC above $49,600",
+      "side": "YES",
+      "contracts": 4,
+      "price": 0.51,
+      "cost": 2.11,
+      "result": "open",
+      "pnl": null
+    },
     {
       "placed": "2026-12-26T01:15:26Z",
       "market": "Hourly: BTC $49,700-49,800",
@@ -82,36 +112,6 @@
       "cost": 1.45,
       "result": "lost",
       "pnl": -1.45
-    },
-    {
-      "placed": "2026-12-25T21:15:48Z",
-      "market": "Hourly: BTC $49,200-49,300",
-      "side": "YES",
-      "contracts": 2,
-      "price": 0.69,
-      "cost": 1.41,
-      "result": "lost",
-      "pnl": -1.41
-    },
-    {
-      "placed": "2026-12-25T21:14:53Z",
-      "market": "Hourly: BTC above $49,500",
-      "side": "NO",
-      "contracts": 2,
-      "price": 0.73,
-      "cost": 1.49,
-      "result": "lost",
-      "pnl": -1.49
-    },
-    {
-      "placed": "2026-12-25T20:31:12Z",
-      "market": "Hourly: BTC above $49,200",
-      "side": "YES",
-      "contracts": 3,
-      "price": 0.8,
-      "cost": 2.44,
-      "result": "won",
-      "pnl": 0.56
     }
   ]
 }

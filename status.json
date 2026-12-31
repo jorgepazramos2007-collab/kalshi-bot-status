@@ -3,7 +3,7 @@
   "mode": "paper",
   "note": "Simulated (fake) money. No real trades are placed.",
   "markets": "Hourly BTC markets (15-minute markets watched, not bet on)",
-  "updated": "2026-12-31T03:34:09Z",
+  "updated": "2026-12-31T03:41:11Z",
   "test_started": "2026-12-20T13:27:28Z",
   "starting_balance": 100.0,
   "balance": 94.57,
